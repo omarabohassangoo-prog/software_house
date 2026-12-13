@@ -1,0 +1,4 @@
+# IAB Tech Lab Authorized Digital Sellers (ads.txt)
+# يتم توليد الملف ديناميكياً من لوحة إعدادات الموقع وجوجل (/admin/site-settings)
+# الصيغة القياسية لـ Google AdSense:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

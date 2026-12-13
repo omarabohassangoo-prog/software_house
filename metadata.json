@@ -1,0 +1,6 @@
+{
+  "name": "مِحور للأعمال — منصة إدارة المؤسسات وخدمات البريد",
+  "description": "منصة متكاملة لإدارة المؤسسات، الخدمات السحابية، الصلاحيات، الفوترة، وخدمة البريد الإلكتروني الاحترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
