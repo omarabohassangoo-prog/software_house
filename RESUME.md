@@ -1,5 +1,5 @@
 # السيرة الذاتية المهنية (Professional Resume / CV)
-## مهندس برمجيات أول / مهندس أنظمة وبنية سحابية
+## مهندس برمجيات أول / مهندس أنظمة وبنية سحابية (Senior Full-Stack & Cloud Systems Architect)
 
 > **🔗 روابط المعاينة الحية و Passport**:
 > - **AI Studio Wrapped Passport**: [https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997](https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997)
@@ -8,34 +8,25 @@
 
 ---
 
-## 👨‍💻 الملخص الشخصي (Profile Summary)
-مهندس برمجيات وتطبيقات مؤسسية متميز بخبرة عميقة في تطوير وبناء المنصات السحابية المتكاملة (Full-Stack). أمتلك القدرة التامة على قيادة وتطوير المنتجات البرمجية من الفكرة وحتى الإنتاج (MVP to Production) مع التركيز على الأداء العالي، أمان الجلسات، هندسة قواعد البيانات، وتجربة المستخدم الاستثنائية.
+## ⚡ المهارات القصيرة لمنصة التوظيف BYTE (Byte-Optimized Skills)
+* **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, React Router 7, RTL UI/UX.
+* **Backend**: Node.js, Express, REST APIs, Session Security, Device Fingerprinting.
+* **Database & DevOps**: SQLite, PostgreSQL Migrations, Git, GitHub Actions, Vercel CI/CD.
+* **Integrations & SEO**: GA4, Google Tag Manager, Consent Mode v2, Google AdSense, Search Console.
 
 ---
 
-## 🛠️ المهارات التقنية (Technical Skills)
-- **لغات البرمجة والتقنيات**: TypeScript, JavaScript, HTML5, CSS3, SQL.
-- **الواجهة الأمامية (Frontend)**: React 19, Vite, Tailwind CSS v4, React Router 7, Lucide Icons, تصميم متجاوب (Responsive) ودعم كامل للغة العربية (RTL).
-- **الخادم الخلفي (Backend)**: Node.js, Express, REST APIs, إدارة الجلسات المشفرة، وتتبع بصمة المتصفح (Device Fingerprinting).
-- **قواعد البيانات**: SQLite, PostgreSQL, تصميم المخططات العلائقية، وتحسين الأداء واستعلامات الـ SQL.
-- **التكاملات والتحليلات السحابية**: Google Analytics 4 (GA4), Google Tag Manager, Google Consent Mode v2, Google AdSense, و Google Search Console.
-- **أمن المعلومات والحوكمة**: مصفوفات الصلاحيات الدقيقة (RBAC), المصادقة الثنائية (2FA), سجلات التدقيق الأمني (Audit Logs).
+## 👨‍💻 الملخص المهني (Profile Summary)
+مهندس برمجيات أول (Senior Full-Stack Engineer) بخبرة واسعة في بناء المنصات السحابية المؤسسية المتكاملة من الصفر للإنتاج. مطوّر منصة "مِحور للأعمال" (93+ صفحة ومسار تشغيلي)، مع خبرة عميقة في أمان الجلسات، قواعد البيانات، وتحقيق أعلى معايير الأداء وتجربة المستخدم.
 
 ---
 
-## 🚀 الإنجاز والمشروع المرجعي (Flagship Project)
+## 🎯 المسمى الوظيفي المستهدف (Target Job Title)
+* **Senior Full-Stack Engineer** / **Cloud Systems Architect**
+
+---
+
+## 🚀 المشروع المرجعي البارز (Flagship Project)
 ### منصة مِحور للأعمال (Mihwar Enterprise Platform)
-- **الوصف**: نظام تشغيل مؤسسي متكامل يضم أكثر من 93 صفحة ومسار تشغيلي لإدارة الهويات، الأقسام والصلاحيات، الفوترة الإلكترونية، وإدارة البريد السحابي عالي الاعتمادية.
-- **الإنجازات القيادية والفنية**:
-  - بناء وتصميم معمارية النظام بالكامل (Full-Stack Monolith).
-  - إنجاز أمن الجلسات المتقدم والتكامل مع أدوات جوجل التحليلية والإعلانية.
-  - ضمان تجربة مستخدم خالية من العيوب وتوافق كامل مع شاشات الحاسوب، التابلت، والهاتف.
-
----
-
-## 🎯 الوظائف المستهدفة والمناسبة (Suitable Job Titles)
-بهذه المهارات والخبرات البرمجية، تعتبر هذه السيرة الذاتية مثالية للتقديم على الوظائف التالية:
-1. **مهندس برمجيات أول (Senior Full-Stack Engineer)**
-2. **مهندس أنظمة وبنية سحابية (Cloud Systems & Backend Architect)**
-3. **قائد فريق التطوير التقني (Lead Software Engineer)**
-4. **مهندس حلول تقنية (Solutions Architect)**
+- نظام تشغيل مؤسسي متكامل لإدارة الهويات، الصلاحيات الدقيقة (RBAC)، الفوترة الإلكترونية، ومنظومة البريد السحابي عالي الاعتمادية.
+- إنجاز هندسة الـ Full-Stack بالكامل، تأمين الجلسات، والتكامل المتقدم مع خدمات Google وحزمة AdSense.
