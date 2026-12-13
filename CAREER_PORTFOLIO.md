@@ -1,10 +1,8 @@
 # ملف التوظيف المهني وعرض المهارات الهندسية (Career Portfolio)
 ## مهندس برمجيات أول / مهندس أنظمة وبنية سحابية
 
-> **🔗 روابط المعاينة الحية و Passport (Live Preview & Passport URLs)**:
-> - [رابط AI Studio Wrapped Passport](https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997)
-> - [رابط التطوير الحي (Development App)](https://ais-dev-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app)
-> - [رابط المعاينة والمشاركة العامة (Shared App)](https://ais-pre-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app)
+> **🔗 رابط AI Studio Wrapped Passport**:
+> - [https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997](https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997)
 
 ---
 

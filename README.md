@@ -1,9 +1,7 @@
 # منصة مِحور للأعمال — البنية المؤسسية وإدارة البريد السحابي
 
-> **🔗 روابط المعاينة الحية و Passport (Live Preview & Passport URLs)**:
-> - **رابط AI Studio Wrapped Passport**: [https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997](https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997)
-> - **رابط المعاينة والتطوير (Development App URL)**: [https://ais-dev-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app](https://ais-dev-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app)
-> - **رابط المشاركة والمعاينة العامة (Shared App URL)**: [https://ais-pre-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app](https://ais-pre-2qbqx4fpx2dcilpg3lsrtu-51300405093.europe-west2.run.app)
+> **🔗 رابط AI Studio Wrapped Passport**:
+> - [https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997](https://aistudio.google.com/wrapped/6c0d6f00-6f20-445e-a200-3824e50f7997)
 
 منصة مؤسسية متكاملة ومحفوظة حقوق النشر، مصممة لإدارة الهويات، الصلاحيات الدقيقة، الفوترة الإلكترونية، ومنظومة الإرسال البريدي السحابي عالية الاعتمادية مع تكامل شامل مع Google Analytics 4 و Google AdSense و Google Search Console.
 
